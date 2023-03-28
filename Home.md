@@ -1,0 +1,1 @@
+Welcome to the Foundation docs! This wiki will guide you through building your own Foundation.
