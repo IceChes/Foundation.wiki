@@ -10,32 +10,35 @@ I used 50% gyroid infill and 4 walls, tops, and bottoms for most parts. However,
 
 # Table
 
-| Part                      |   | Quantity |   | Optional?   |
-|---------------------------|---|----------|---|-------------|
-| 2040 Bracket              |   | 4        |   | Required    |
-| 2040 Plate                |   | 4        |   | Optional    |
-| Blower                    |   | 1        |   | Recommended |
-| Extruder Mount            |   | 1        |   | Required    |
-| Foot                      |   | 4        |   | Required    |
-| IEC Socket Mount Plate    |   | 1        |   | Required    |
-| PSU Mount - Long          |   | 2        |   | Required    |
-| PSU Mount - Short         |   | 2        |   | Required    |
-| Plate 1 - Main Plate      |   | 1        |   | Required    |
-| Plate 2 - Mainboard Plate |   | 1        |   | Required    |
-| Top Constraint - Left     |   | 1        |   | Required    |
-| Top Constraint - Right    |   | 1        |   | Required    |
-| X - Left Side Module      |   | 1        |   | Required    |
-| X - Right Side Module     |   | 1        |   | Required    |
-| Y Motor Mount - Left      |   | 1        |   | Required    |
-| Y Motor Mount - Right     |   | 1        |   | Required    |
-| Z Module - Left           |   | 1        |   | Required    |
-| Z Module - Right          |   | 1        |   | Required    |
-|                           |   |          |   |             |
-| EVA Backplate             |   | 1        |   | Required    |
-| EVA Top Plate             |   | 1        |   | Required    |
-| EVA Plate                 |   | 1        |   | Required    |
-| EVA V6 Support            |   | 1        |   | Required    |
-| EVA V6 Clamp              |   | 1        |   | Required    |
-| EVA Face                  |   | 1        |   | Required    |
-| EVA V6 Duct               |   | 1        |   | Required    |
-| Touch Sensor Mount        |   | 1        |   | Required    |
+| Part                             |  | Quantity | Optional? | 
+|----------------------------------|--|----------|-----------| 
+| 2040 Corner Bracket              |  | 4        | No        | 
+| 2040 Plate                       |  | 4        | Yes       | 
+| BLTouch Holder                   |  | 1        | No        | 
+| Blower                           |  | 1        | No        | 
+| Extruder Mount                   |  | 1        | No        | 
+| Foot                             |  | 4        | No        | 
+| IEC Socket Plate                 |  | 1        | No        | 
+| Linear Rod Mount                 |  | 4        | No        | 
+| Main Electronics Plate           |  | 1        | No        | 
+| Mainboard Electronics Plate      |  | 1        | No        | 
+| PSU Mount - Long                 |  | 2        | No        | 
+| PSU Mount - Short                |  | 2        | No        | 
+| Top Constraint - Left Bracket    |  | 1        | No        | 
+| Top Constraint - Left Tensioner  |  | 1        | No        | 
+| Top Constraint - Left            |  | 1        | No        | 
+| Top Constraint - Right Bracket   |  | 1        | No        | 
+| Top Constraint - Right Tensioner |  | 1        | No        | 
+| Top Constraint - Right           |  | 1        | No        | 
+| X - Left Side Module             |  | 1        | No        | 
+| X - Right Side Module            |  | 1        | No        | 
+| X Axis Tensioner                 |  | 1        | No        | 
+| Y Idler - Left                   |  | 1        | No        | 
+| Y Idler - Right                  |  | 1        | No        | 
+| Y Idler Tensioner                |  | 1        | No        | 
+| Y Motor Mount - Left             |  | 1        | No        | 
+| Y Motor Mount - Right            |  | 1        | No        | 
+| Z Bracket                        |  | 2        | No        | 
+| Z Module - Left                  |  | 1        | No        | 
+| Z Module - Right                 |  | 1        | No        | 
+
